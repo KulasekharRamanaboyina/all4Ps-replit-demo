@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { ArrowDownRight } from "lucide-react";
+import { Link } from "wouter";
 
 export function Hero() {
   const containerVariants = {
@@ -51,16 +52,17 @@ export function Hero() {
             Meridian is a design and engineering studio building cinematic experiences for the world's most ambitious companies.
           </motion.p>
 
-          <motion.button 
-            variants={itemVariants}
-            onClick={() => document.getElementById("work")?.scrollIntoView({ behavior: "smooth" })}
-            className="group flex items-center gap-4 text-white text-lg font-medium"
-          >
-            <span>Explore Archive</span>
-            <div className="p-4 rounded-full bg-white/5 border border-white/10 group-hover:bg-primary group-hover:border-primary transition-all duration-300">
-              <ArrowDownRight className="w-5 h-5 group-hover:rotate-[-45deg] transition-transform duration-300" />
-            </div>
-          </motion.button>
+          <motion.div variants={itemVariants}>
+            <Link 
+              href="/work"
+              className="group flex items-center gap-4 text-white text-lg font-medium"
+            >
+              <span>Explore Archive</span>
+              <div className="p-4 rounded-full bg-white/5 border border-white/10 group-hover:bg-primary group-hover:border-primary transition-all duration-300">
+                <ArrowDownRight className="w-5 h-5 group-hover:rotate-[-45deg] transition-transform duration-300" />
+              </div>
+            </Link>
+          </motion.div>
         </div>
       </motion.div>
     </section>

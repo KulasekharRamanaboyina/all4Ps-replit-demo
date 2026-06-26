@@ -1,4 +1,6 @@
 import { motion } from "framer-motion";
+import { Link } from "wouter";
+import { ArrowRight } from "lucide-react";
 
 const services = [
   {
@@ -54,10 +56,13 @@ export function Services() {
               <div className="md:col-span-4">
                 <h4 className="font-display text-3xl font-bold text-white">{service.title}</h4>
               </div>
-              <div className="md:col-span-6">
+              <div className="md:col-span-6 flex flex-col md:flex-row gap-6 md:items-start md:justify-between">
                 <p className="text-lg text-muted-foreground leading-relaxed">
                   {service.desc}
                 </p>
+                <Link href="/services" className="shrink-0 p-3 rounded-full bg-white/5 border border-white/10 group-hover:bg-primary group-hover:border-primary transition-all duration-300">
+                  <ArrowRight className="w-5 h-5 text-white group-hover:translate-x-1 transition-transform duration-300" />
+                </Link>
               </div>
             </motion.div>
           ))}
