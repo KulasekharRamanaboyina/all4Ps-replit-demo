@@ -3,6 +3,30 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Link } from "wouter";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/sections/Footer";
+import { FAQ } from "@/components/sections/FAQ";
+
+const servicesFAQs = [
+  {
+    question: "How do I know which service is right for me?",
+    answer: "Most clients come in knowing they have a problem, not necessarily which service solves it. We start every engagement with a discovery conversation to understand the real underlying challenge — then we recommend a scope. You don't need to know if you need 'Brand Identity' or 'Digital Experience' before you reach out."
+  },
+  {
+    question: "Do you offer retainer arrangements?",
+    answer: "Yes. For clients who need ongoing creative and engineering support, we offer monthly retainers starting from 20 hours per month. Retainers give you priority scheduling and a dedicated team that already understands your brand. Most of our long-term clients start with a project engagement and move to a retainer after launch."
+  },
+  {
+    question: "Who owns the work once a project is complete?",
+    answer: "You do — entirely. Upon final payment, all deliverables, source files, design assets, and code repositories transfer to you. We retain the right to display finished work in our portfolio (unless you request otherwise), but you own everything we create."
+  },
+  {
+    question: "Do you work with clients outside your listed services?",
+    answer: "Our four core disciplines cover the vast majority of client needs, but we occasionally take on adjacent work — editorial campaigns, spatial design direction, product naming — when it intersects with our strengths. If you have something unconventional, bring it to us."
+  },
+  {
+    question: "Can I engage you for just one part of a project?",
+    answer: "Absolutely. While we deliver the strongest results when involved end-to-end, we understand that some clients have existing partners or internal teams. We can plug into your workflow as strategic creative direction, design-only, or engineering-only — whatever the project requires."
+  }
+];
 
 const expandedServices = [
   {
@@ -171,6 +195,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
+      <FAQ items={servicesFAQs} />
       <Footer />
     </main>
   );

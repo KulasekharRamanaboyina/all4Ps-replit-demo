@@ -1,6 +1,26 @@
 import { motion } from "framer-motion";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/sections/Footer";
+import { FAQ } from "@/components/sections/FAQ";
+
+const aboutFAQs = [
+  {
+    question: "How large is the Meridian team?",
+    answer: "We operate as a focused studio of 12 — strategists, designers, engineers, and motion artists. We deliberately stay small. It means every senior person is hands-on with your project, not delegating to juniors. We scale specific projects with a trusted network of specialist collaborators when the scope requires it."
+  },
+  {
+    question: "Are you fully remote, or do you have offices?",
+    answer: "We have studios in New York and London, with a distributed team across North America and Europe. Most client work happens asynchronously, but we travel for kickoff workshops and key milestone reviews when it adds value. We don't believe proximity is a prerequisite for great collaboration."
+  },
+  {
+    question: "What is your studio philosophy in practice?",
+    answer: "We believe that the best creative work emerges from a willingness to make decisive, exclusive choices. We reject the idea that design should please everyone. Our process is built around understanding a client's core truth — what makes them genuinely different — and then building everything around that with craft and conviction."
+  },
+  {
+    question: "Do you hire externally or take on interns?",
+    answer: "We hire rarely and deliberately. When we do, we look for people with strong points of view and a track record of making things — not just making decks about things. We occasionally take on final-year placement students in design and engineering. Follow us on LinkedIn to see when openings arise."
+  }
+];
 
 export default function AboutPage() {
   const team = [
@@ -124,6 +144,7 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <FAQ items={aboutFAQs} />
       <Footer />
     </main>
   );

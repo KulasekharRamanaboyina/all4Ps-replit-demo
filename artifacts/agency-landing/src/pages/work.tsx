@@ -5,6 +5,26 @@ import { ArrowUpRight } from "lucide-react";
 import { projects } from "@/data/projects";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/sections/Footer";
+import { FAQ } from "@/components/sections/FAQ";
+
+const workFAQs = [
+  {
+    question: "Are all the projects shown under NDA?",
+    answer: "Some client relationships require confidentiality, so not every project we've completed appears here. What you see in our archive represents work where we have explicit permission to share. If you're curious about experience in a specific industry we haven't listed, ask us directly — we may have relevant work we can discuss privately."
+  },
+  {
+    question: "Can you share results and metrics for these projects?",
+    answer: "Yes, and we encourage it. Every project in our archive comes with measurable outcomes. The full detail — including engagement lifts, conversion improvements, and revenue impact — is available on the individual case study pages. We believe work should be judged by what it achieves, not just how it looks."
+  },
+  {
+    question: "Do you only work on large-scale projects?",
+    answer: "Our portfolio skews toward complex, multi-discipline engagements, but we occasionally take on tightly scoped work when the creative challenge is genuinely interesting. If you have a focused need — a specific redesign, a component system, a campaign — reach out and we'll be honest about whether it's a good fit."
+  },
+  {
+    question: "How do you select which projects to take on?",
+    answer: "We look for alignment in two places: the ambition of the work itself and the quality of the client relationship. We turn down projects where we can't add meaningful value, or where the brief demands safe, committee-driven output. The best work happens when clients trust us to make strong decisions."
+  }
+];
 
 const categories = ["All", "Brand Identity", "Digital Experience", "Web Platform", "Motion & Engineering"];
 
@@ -103,6 +123,7 @@ export default function WorkPage() {
         )}
       </section>
 
+      <FAQ items={workFAQs} />
       <Footer />
     </main>
   );

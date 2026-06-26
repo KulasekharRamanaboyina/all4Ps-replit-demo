@@ -5,10 +5,34 @@ import { Work } from "@/components/sections/Work";
 import { Services } from "@/components/sections/Services";
 import { Testimonial } from "@/components/sections/Testimonial";
 import { Footer } from "@/components/sections/Footer";
+import { FAQ } from "@/components/sections/FAQ";
 import { Navbar } from "@/components/layout/Navbar";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { ArrowUpRight } from "lucide-react";
+
+const homeFAQs = [
+  {
+    question: "What kind of companies do you work with?",
+    answer: "We work with ambitious founders, CMOs, and product leaders at companies ranging from well-funded startups to established enterprises. Our sweet spot is companies that have outgrown their current digital presence and need a partner who can think strategically while executing at the highest craft level."
+  },
+  {
+    question: "How long does a typical project take?",
+    answer: "Scope determines timeline. A brand identity engagement typically runs 6–10 weeks. A full digital experience — design through engineering — is usually 12–20 weeks. We don't rush craft, but we also don't pad timelines. Every project gets a clear milestone map from kickoff."
+  },
+  {
+    question: "Do you publish your pricing?",
+    answer: "We don't publish fixed rates because every engagement is scoped to what you actually need — not a pre-packaged tier. Engagements typically start at $25,000. Reach out and we'll give you a straight answer on what your project would require within 24 hours."
+  },
+  {
+    question: "Can you handle both design and engineering?",
+    answer: "Yes — and this is one of our core strengths. Most agencies hand off between design and development teams, creating costly gaps. At Meridian, design and engineering work in the same room from day one. The result is work that is as technically sound as it is visually distinctive."
+  },
+  {
+    question: "What does the onboarding process look like?",
+    answer: "It starts with a 30-minute discovery call where we learn about your goals, constraints, and timeline. If there's a fit, we produce a tailored proposal within a week. Once agreed, we kick off with an intensive strategy session before a single pixel is pushed."
+  }
+];
 
 export default function Home() {
   return (
@@ -44,6 +68,7 @@ export default function Home() {
         </motion.div>
       </section>
 
+      <FAQ items={homeFAQs} />
       <Footer />
     </main>
   );

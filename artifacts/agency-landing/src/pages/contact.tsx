@@ -9,6 +9,30 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { useState } from "react";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/sections/Footer";
+import { FAQ } from "@/components/sections/FAQ";
+
+const contactFAQs = [
+  {
+    question: "How quickly will you respond to an inquiry?",
+    answer: "Within 24 hours on business days — always. If you submit a project inquiry via our form, you'll hear from a senior team member directly. We don't use auto-responders or BDR sequences. You'll talk to the people who will actually work on your project."
+  },
+  {
+    question: "Is there a minimum project budget?",
+    answer: "Our engagements typically start at $25,000. Below that threshold, we're not able to do the work justice. If your budget is smaller, we're happy to point you toward resources and tools that might be a better fit for your current stage."
+  },
+  {
+    question: "Do you offer a free initial consultation?",
+    answer: "Yes. Our first conversation is always complimentary and comes with no obligation. We use that time to understand your goals and give you a candid view of what's possible. If there's a fit, we'll outline a proposed scope. If not, we'll tell you honestly."
+  },
+  {
+    question: "Can we meet in person before committing?",
+    answer: "Absolutely. If you're in New York or London, we're happy to meet at our studio. For clients elsewhere, we typically conduct discovery meetings over video. We find that 60 minutes of focused conversation reveals more than weeks of email exchange."
+  },
+  {
+    question: "What information should I have ready before reaching out?",
+    answer: "The more context the better, but don't let preparation become a barrier. At minimum, it helps to know roughly what you're trying to achieve, your approximate timeline, and your budget range. Everything else we can explore together in the first conversation."
+  }
+];
 
 const formSchema = z.object({
   name: z.string().min(2, "Name is required"),
@@ -220,6 +244,7 @@ export default function ContactPage() {
         </div>
       </section>
 
+      <FAQ items={contactFAQs} />
       <Footer />
     </main>
   );

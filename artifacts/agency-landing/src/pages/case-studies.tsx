@@ -5,6 +5,30 @@ import { ArrowUpRight } from "lucide-react";
 import { projects } from "@/data/projects";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/sections/Footer";
+import { FAQ } from "@/components/sections/FAQ";
+
+const caseStudyFAQs = [
+  {
+    question: "How do you measure the success of a project?",
+    answer: "We agree on success metrics at the start of every engagement — before any design work begins. Depending on the project, these might include conversion rates, time-on-site, brand recall scores, revenue attributed to a new platform, or user satisfaction. We revisit these metrics at 30, 60, and 90 days post-launch."
+  },
+  {
+    question: "Are all client results publicly shareable?",
+    answer: "Not all — some clients operate in competitive markets where specific metrics are commercially sensitive. In those cases, we share directional results (e.g. 'significant increase in qualified leads') rather than precise figures. Where clients have given us full permission, we publish the complete data."
+  },
+  {
+    question: "Do clients contribute to the case study content?",
+    answer: "Always. We draft the narrative and share it with the client for review before publishing. Client quotes and testimonials are always verified and approved. We never publish anything about a client relationship without their explicit sign-off."
+  },
+  {
+    question: "Can I speak with a client reference before committing?",
+    answer: "Yes. Once we're in serious conversations about a project, we can connect you with past clients who have agreed to serve as references. We'll match you with someone whose project was similar in scope or industry to yours."
+  },
+  {
+    question: "How long after project completion do you publish a case study?",
+    answer: "Typically 60–90 days post-launch, once we have meaningful performance data to report. We don't publish case studies based purely on aesthetics — we wait until there's a real outcome story to tell."
+  }
+];
 
 function AnimatedCounter({ value, suffix = "" }: { value: number, suffix?: string }) {
   const count = useMotionValue(0);
@@ -191,6 +215,7 @@ export default function CaseStudiesPage() {
         </motion.div>
       </section>
 
+      <FAQ items={caseStudyFAQs} />
       <Footer />
     </main>
   );

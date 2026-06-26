@@ -5,6 +5,26 @@ import { ArrowUpRight } from "lucide-react";
 import { blogPosts } from "@/data/blog-posts";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/sections/Footer";
+import { FAQ } from "@/components/sections/FAQ";
+
+const blogFAQs = [
+  {
+    question: "How often do you publish new articles?",
+    answer: "We aim for two to three substantive pieces per month. We don't publish on a rigid editorial calendar — every post goes out when it's genuinely ready. You'll find that our articles are longer and more considered than typical agency blog content, because we only write when we have something worth saying."
+  },
+  {
+    question: "Who writes the content on this blog?",
+    answer: "Every article is written by an active member of the Meridian team — the same strategists, designers, and engineers working on client projects. We don't use ghostwriters or content agencies. The perspective you read is the perspective that shapes our work."
+  },
+  {
+    question: "Can I republish or reference your articles?",
+    answer: "Yes, with attribution. You're welcome to quote and link to our content freely. For full republication, please reach out first — we typically grant permission, but we want to know where our work is appearing."
+  },
+  {
+    question: "Do you accept guest contributions?",
+    answer: "Rarely, and only from practitioners with something genuinely new to add. We don't accept sponsored posts or link-building submissions. If you have a perspective that would resonate with our audience and isn't available elsewhere, send us a pitch and we'll take a look."
+  }
+];
 
 export default function BlogPage() {
   const featuredPost = blogPosts.find(p => p.featured) || blogPosts[0];
@@ -159,6 +179,7 @@ export default function BlogPage() {
         </div>
       </section>
 
+      <FAQ items={blogFAQs} />
       <Footer />
     </main>
   );
