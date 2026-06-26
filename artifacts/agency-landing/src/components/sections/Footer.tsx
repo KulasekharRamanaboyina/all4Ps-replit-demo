@@ -1,3 +1,5 @@
+"use client";
+
 import { motion } from "framer-motion";
 
 export function Footer() {
@@ -16,8 +18,8 @@ export function Footer() {
               Let's Build <br />
               <span className="text-primary">Something</span>
             </h2>
-            <a 
-              href="mailto:hello@meridian.studio" 
+            <a
+              href="mailto:hello@meridian.studio"
               className="inline-block text-2xl md:text-3xl text-muted-foreground hover:text-white border-b border-muted-foreground hover:border-white transition-all duration-300 pb-1"
             >
               hello@meridian.studio
@@ -32,16 +34,15 @@ export function Footer() {
               <a href="#" className="text-muted-foreground hover:text-primary transition-colors">LinkedIn</a>
               <a href="#" className="text-muted-foreground hover:text-primary transition-colors">Behance</a>
             </div>
-            
             <div className="flex flex-col gap-4 text-lg">
               <div className="font-medium text-white mb-2 uppercase tracking-widest text-sm">Offices</div>
               <div className="text-muted-foreground">
                 <p className="text-white">New York</p>
-                <p className="text-sm mt-1">100 Broadway,<br/>NY 10005</p>
+                <p className="text-sm mt-1">100 Broadway,<br />NY 10005</p>
               </div>
               <div className="text-muted-foreground mt-4">
                 <p className="text-white">London</p>
-                <p className="text-sm mt-1">Shoreditch High St,<br/>E1 6PQ</p>
+                <p className="text-sm mt-1">Shoreditch High St,<br />E1 6PQ</p>
               </div>
             </div>
           </div>

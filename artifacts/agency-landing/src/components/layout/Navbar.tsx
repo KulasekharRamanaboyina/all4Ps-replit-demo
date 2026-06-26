@@ -1,6 +1,9 @@
-import { useState, useEffect } from "react";
+"use client";
+
+import { useState } from "react";
 import { motion, useScroll, useMotionValueEvent, AnimatePresence } from "framer-motion";
-import { Link, useLocation } from "wouter";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, X, ArrowUp } from "lucide-react";
 
 export function Navbar() {
@@ -8,7 +11,7 @@ export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [showScrollTop, setShowScrollTop] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [location] = useLocation();
+  const pathname = usePathname();
 
   useMotionValueEvent(scrollY, "change", (latest) => {
     setScrolled(latest > 50);
@@ -23,17 +26,12 @@ export function Navbar() {
     { label: "Case Studies", path: "/case-studies" },
   ];
 
-  useEffect(() => {
-    setMobileMenuOpen(false);
-  }, [location]);
-
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   return (
     <>
-      {/* Sticky Navbar — always visible */}
       <motion.header
         initial={{ y: 0 }}
         className={`fixed top-0 inset-x-0 z-50 flex items-center justify-between px-6 md:px-12 py-4 transition-colors duration-300 ${
@@ -52,7 +50,7 @@ export function Navbar() {
               key={item.path}
               href={item.path}
               className={`transition-colors duration-200 ${
-                location.startsWith(item.path)
+                pathname.startsWith(item.path)
                   ? "text-white"
                   : "text-muted-foreground hover:text-white"
               }`}
@@ -72,7 +70,6 @@ export function Navbar() {
         </div>
 
         <button
-          data-testid="mobile-menu-toggle"
           className="md:hidden text-white z-50 p-2"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
         >
@@ -80,7 +77,6 @@ export function Navbar() {
         </button>
       </motion.header>
 
-      {/* Mobile Menu Overlay */}
       <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
@@ -100,21 +96,18 @@ export function Navbar() {
                 >
                   <Link
                     href={item.path}
-                    className={`${location.startsWith(item.path) ? "text-primary" : "text-white"}`}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className={`${pathname.startsWith(item.path) ? "text-primary" : "text-white"}`}
                   >
                     {item.label}
                   </Link>
                 </motion.div>
               ))}
             </nav>
-
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.4 }}
-            >
+            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4 }}>
               <Link
                 href="/contact"
+                onClick={() => setMobileMenuOpen(false)}
                 className="block text-center w-full px-5 py-4 bg-white text-black font-semibold text-lg hover:bg-primary hover:text-white transition-colors duration-300 uppercase tracking-widest"
               >
                 Let's Talk
@@ -124,7 +117,6 @@ export function Navbar() {
         )}
       </AnimatePresence>
 
-      {/* Scroll-to-Top Button — bottom-left, orange */}
       <AnimatePresence>
         {showScrollTop && (
           <motion.button
@@ -134,7 +126,6 @@ export function Navbar() {
             exit={{ opacity: 0, y: 16 }}
             transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
             onClick={scrollToTop}
-            data-testid="scroll-to-top"
             className="fixed bottom-8 left-8 z-50 w-12 h-12 bg-primary text-white flex items-center justify-center hover:bg-primary/80 transition-colors duration-200 shadow-lg shadow-primary/30"
             aria-label="Scroll to top"
           >

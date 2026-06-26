@@ -1,3 +1,5 @@
+"use client";
+
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Plus, Minus } from "lucide-react";
@@ -41,7 +43,6 @@ export function FAQ({ items }: FAQProps) {
               className="border-b border-white/10"
             >
               <button
-                data-testid={`faq-toggle-${index}`}
                 onClick={() => setOpenIndex(openIndex === index ? null : index)}
                 className="w-full flex items-start justify-between gap-8 py-8 text-left group"
               >

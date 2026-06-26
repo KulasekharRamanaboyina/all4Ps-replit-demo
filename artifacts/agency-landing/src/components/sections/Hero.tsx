@@ -1,16 +1,15 @@
+"use client";
+
 import { motion } from "framer-motion";
 import { ArrowDownRight } from "lucide-react";
-import { Link } from "wouter";
+import Link from "next/link";
 
 export function Hero() {
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
-      transition: {
-        staggerChildren: 0.1,
-        delayChildren: 0.2,
-      },
+      transition: { staggerChildren: 0.1, delayChildren: 0.2 },
     },
   };
 
@@ -25,7 +24,6 @@ export function Hero() {
 
   return (
     <section className="relative min-h-[100dvh] flex flex-col justify-end pb-24 pt-32 px-6 md:px-12 overflow-hidden">
-      {/* Background subtle noise/gradient could go here */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/10 via-background to-background pointer-events-none" />
 
       <motion.div
@@ -39,7 +37,7 @@ export function Hero() {
           <p className="text-primary font-medium tracking-widest text-sm uppercase">Premier Digital Agency</p>
         </motion.div>
 
-        <motion.h1 
+        <motion.h1
           variants={itemVariants}
           className="font-display text-5xl md:text-8xl lg:text-[10rem] font-bold leading-[0.85] tracking-tight uppercase text-white mb-8"
         >
@@ -53,10 +51,7 @@ export function Hero() {
           </motion.p>
 
           <motion.div variants={itemVariants}>
-            <Link 
-              href="/work"
-              className="group flex items-center gap-4 text-white text-lg font-medium"
-            >
+            <Link href="/work" className="group flex items-center gap-4 text-white text-lg font-medium">
               <span>Explore Archive</span>
               <div className="p-4 rounded-full bg-white/5 border border-white/10 group-hover:bg-primary group-hover:border-primary transition-all duration-300">
                 <ArrowDownRight className="w-5 h-5 group-hover:rotate-[-45deg] transition-transform duration-300" />
