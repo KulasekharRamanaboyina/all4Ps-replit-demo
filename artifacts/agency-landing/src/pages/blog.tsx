@@ -32,7 +32,7 @@ export default function BlogPage() {
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           className="mb-16 md:mb-24"
         >
-          <h1 className="font-display text-5xl md:text-8xl font-bold text-white uppercase tracking-tight mb-6">Journal</h1>
+          <h1 className="font-display text-5xl md:text-8xl font-bold text-white uppercase tracking-tight mb-6">Blog</h1>
           <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl font-light">
             Thinking from inside the studio.
           </p>

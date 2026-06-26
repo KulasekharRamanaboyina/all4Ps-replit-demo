@@ -14,7 +14,7 @@ export default function BlogPostPage() {
     return (
       <div className="min-h-screen bg-background flex flex-col items-center justify-center text-center px-6">
         <h1 className="font-display text-5xl font-bold text-white mb-4">Post Not Found</h1>
-        <Link href="/blog" className="text-primary hover:text-white transition-colors">Return to Journal</Link>
+        <Link href="/blog" className="text-primary hover:text-white transition-colors">Return to Blog</Link>
       </div>
     );
   }
@@ -36,7 +36,7 @@ export default function BlogPostPage() {
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
         >
           <Link href="/blog" className="inline-flex items-center gap-2 text-white/70 hover:text-white transition-colors mb-12 font-medium">
-            <ArrowLeft size={16} /> Back to Journal
+            <ArrowLeft size={16} /> Back to Blog
           </Link>
           
           <p className="text-sm font-medium tracking-widest text-primary uppercase mb-6">{post.category}</p>

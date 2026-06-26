@@ -24,7 +24,7 @@ export function Navbar() {
     { label: "Work", path: "/work" },
     { label: "Services", path: "/services" },
     { label: "About", path: "/about" },
-    { label: "Journal", path: "/blog" },
+    { label: "Blog", path: "/blog" },
     { label: "Case Studies", path: "/case-studies" },
   ];
 
