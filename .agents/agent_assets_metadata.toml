@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "mOW0uHxWVARQ-ymlZk7y8"
+uri = "file://artifacts/agency-landing/public/portfolio-1.png"
+type = "image"
+title = "Moody abstract metallic product shot"
+
+[[generated]]
+id = "hoQytAjm021N1mY57jQ9x"
+uri = "file://artifacts/agency-landing/public/portfolio-2.png"
+type = "image"
+title = "Brutalist architectural space dramatic lighting"
+
+[[generated]]
+id = "XHGmu5JIinmVgwbnDjTe2"
+uri = "file://artifacts/agency-landing/public/portfolio-3.png"
+type = "image"
+title = "Premium stationery brand identity mockup"
+
+[[generated]]
+id = "lBnTcv2qR7HMPMuPZ3ybC"
+uri = "file://artifacts/agency-landing/public/portfolio-4.png"
+type = "image"
+title = "Digital experience glowing conceptual art"
