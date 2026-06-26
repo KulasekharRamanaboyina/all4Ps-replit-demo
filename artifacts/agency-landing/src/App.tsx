@@ -3,6 +3,9 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { AnimatePresence, motion } from "framer-motion";
+import BlogPage from "@/pages/blog";
+import BlogPostPage from "@/pages/blog-post";
+import CaseStudiesPage from "@/pages/case-studies";
 import Home from "@/pages/home";
 import WorkPage from "@/pages/work";
 import CaseStudyPage from "@/pages/case-study";
@@ -34,6 +37,9 @@ function Router() {
       <AnimatedPage key={location}>
         <Switch location={location}>
           <Route path="/" component={Home} />
+          <Route path="/blog" component={BlogPage} />
+          <Route path="/blog/:slug" component={BlogPostPage} />
+          <Route path="/case-studies" component={CaseStudiesPage} />
           <Route path="/work" component={WorkPage} />
           <Route path="/work/:slug" component={CaseStudyPage} />
           <Route path="/services" component={ServicesPage} />

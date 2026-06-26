@@ -24,6 +24,8 @@ export function Navbar() {
     { label: "Work", path: "/work" },
     { label: "Services", path: "/services" },
     { label: "About", path: "/about" },
+    { label: "Journal", path: "/blog" },
+    { label: "Case Studies", path: "/case-studies" },
   ];
 
   useEffect(() => {
@@ -47,7 +49,7 @@ export function Navbar() {
           MERIDIAN
         </Link>
 
-        <nav className="hidden md:flex items-center gap-8 text-sm font-medium">
+        <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
           {navItems.map((item) => (
             <Link 
               key={item.path} 
