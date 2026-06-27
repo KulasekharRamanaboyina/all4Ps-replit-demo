@@ -19,7 +19,7 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Meridian Studio — Premium Digital Agency",
+  title: "all4Ps | Deep Tech B2B Marketing Agency",
   description:
     "A design and engineering studio building cinematic experiences for the world's most ambitious companies.",
 };

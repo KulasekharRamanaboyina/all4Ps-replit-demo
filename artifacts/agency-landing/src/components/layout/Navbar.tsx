@@ -41,7 +41,7 @@ export function Navbar() {
         }`}
       >
         <Link href="/" className="font-display font-bold text-xl tracking-wider text-white z-50">
-          MERIDIAN
+          all4Ps
         </Link>
 
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">

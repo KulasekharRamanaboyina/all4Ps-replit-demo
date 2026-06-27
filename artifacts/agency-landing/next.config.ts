@@ -1,3 +1,4 @@
+import path from "path";
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
@@ -7,6 +8,8 @@ const nextConfig: NextConfig = {
   },
   trailingSlash: false,
   allowedDevOrigins: ["*.replit.dev", "*.pike.replit.dev"],
+
+  outputFileTracingRoot: path.join(__dirname, "../.."),
 };
 
 export default nextConfig;
