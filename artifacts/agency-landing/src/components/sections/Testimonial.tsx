@@ -1,3 +1,5 @@
+"use client";
+
 import { motion } from "framer-motion";
 
 export function Testimonial() {
@@ -11,7 +13,7 @@ export function Testimonial() {
           initial={{ opacity: 0, scale: 0.95 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
-          transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
         >
           <div className="text-primary text-6xl md:text-8xl font-serif mb-6 leading-none">"</div>
           <h3 className="font-display text-2xl md:text-4xl lg:text-5xl font-medium text-white leading-tight mb-12">

@@ -61,7 +61,7 @@ export default function ContactPage() {
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
           className="mb-16 md:mb-24"
         >
           <h1 className="font-display text-5xl md:text-8xl lg:text-[8rem] font-bold text-white uppercase tracking-tight leading-[0.9] mb-8">

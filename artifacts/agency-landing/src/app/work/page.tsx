@@ -42,7 +42,7 @@ export default function WorkPage() {
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
           className="mb-16 md:mb-24"
         >
           <h1 className="font-display text-5xl md:text-8xl font-bold text-white uppercase tracking-tight mb-6">Archive</h1>
@@ -81,7 +81,7 @@ export default function WorkPage() {
                 initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.95 }}
-                transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+                transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
                 className="group"
               >
                 <Link href={`/work/${project.slug}`} className="block">

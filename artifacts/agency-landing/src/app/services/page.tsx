@@ -65,7 +65,7 @@ export default function ServicesPage() {
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
           className="mb-16"
         >
           <h1 className="font-display text-5xl md:text-8xl font-bold text-white uppercase tracking-tight mb-6">What We Do</h1>
@@ -99,7 +99,7 @@ export default function ServicesPage() {
                         initial={{ height: 0, opacity: 0 }}
                         animate={{ height: "auto", opacity: 1 }}
                         exit={{ height: 0, opacity: 0 }}
-                        transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
+                        transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
                         className="overflow-hidden"
                       >
                         <div className="pt-6 pb-4 border-t border-white/10 mt-6">

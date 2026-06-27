@@ -23,7 +23,7 @@ export function FAQ({ items }: FAQProps) {
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
           className="mb-16"
         >
           <p className="text-sm font-medium tracking-widest text-primary uppercase mb-4">FAQ</p>
@@ -39,7 +39,7 @@ export function FAQ({ items }: FAQProps) {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
-              transition={{ duration: 0.5, delay: index * 0.06, ease: [0.16, 1, 0.3, 1] }}
+              transition={{ duration: 0.5, delay: index * 0.06, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
               className="border-b border-white/10"
             >
               <button
@@ -61,7 +61,7 @@ export function FAQ({ items }: FAQProps) {
                     initial={{ height: 0, opacity: 0 }}
                     animate={{ height: "auto", opacity: 1 }}
                     exit={{ height: 0, opacity: 0 }}
-                    transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
+                    transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
                     className="overflow-hidden"
                   >
                     <p className="text-lg text-muted-foreground leading-relaxed pb-10 max-w-4xl">

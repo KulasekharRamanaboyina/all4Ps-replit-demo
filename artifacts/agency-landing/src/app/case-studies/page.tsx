@@ -57,7 +57,7 @@ export default function CaseStudiesPage() {
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
           className="mb-16 md:mb-24 text-center max-w-4xl mx-auto"
         >
           <h1 className="font-display text-5xl md:text-8xl font-bold text-white uppercase tracking-tight mb-6">Case Studies</h1>
@@ -93,7 +93,7 @@ export default function CaseStudiesPage() {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
-              transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+              transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
             >
               <Link href={`/work/${project.slug}`} className="group block">
                 <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center py-12 border-b border-white/10 hover:bg-white/[0.02] transition-colors px-4 -mx-4 rounded-sm">

@@ -124,7 +124,7 @@ export function Navbar() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 16 }}
-            transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
             onClick={scrollToTop}
             className="fixed bottom-8 left-8 z-50 w-12 h-12 bg-primary text-white flex items-center justify-center hover:bg-primary/80 transition-colors duration-200 shadow-lg shadow-primary/30"
             aria-label="Scroll to top"

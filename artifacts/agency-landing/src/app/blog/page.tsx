@@ -44,7 +44,7 @@ export default function BlogPage() {
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
           className="mb-16 md:mb-24"
         >
           <h1 className="font-display text-5xl md:text-8xl font-bold text-white uppercase tracking-tight mb-6">Blog</h1>
@@ -56,7 +56,7 @@ export default function BlogPage() {
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.2, duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ delay: 0.2, duration: 0.8, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
         >
           <Link href={`/blog/${featuredPost.slug}`} className="block group">
             <motion.div
@@ -97,7 +97,7 @@ export default function BlogPage() {
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-80px" }}
-                transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: index * 0.1 }}
+                transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] as [number, number, number, number], delay: index * 0.1 }}
                 className="group h-full"
               >
                 <Link href={`/blog/${post.slug}`} className="flex flex-col h-full border border-white/5 hover:border-white/20 p-4 rounded-lg transition-colors bg-white/[0.01]">

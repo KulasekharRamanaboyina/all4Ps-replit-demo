@@ -10,7 +10,7 @@ export function Footer() {
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
           className="flex flex-col md:flex-row justify-between items-start gap-12 border-b border-white/10 pb-24"
         >
           <div className="max-w-2xl">

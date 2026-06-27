@@ -30,7 +30,7 @@ export function BlogPostContent({ slug }: { slug: string }) {
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
         >
           <Link href="/blog" className="inline-flex items-center gap-2 text-white/70 hover:text-white transition-colors mb-12 font-medium">
             <ArrowLeft size={16} /> Back to Blog
@@ -72,7 +72,7 @@ export function BlogPostContent({ slug }: { slug: string }) {
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-10%" }}
-                transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+                transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
                 className="text-xl text-muted-foreground leading-relaxed mb-8"
               >
                 {p}
@@ -82,7 +82,7 @@ export function BlogPostContent({ slug }: { slug: string }) {
                   initial={{ opacity: 0, x: -20 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
-                  transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+                  transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
                   className="text-3xl md:text-4xl font-display font-bold text-white border-l-4 border-primary pl-8 my-16 leading-tight"
                 >
                   "{pullQuote}"
