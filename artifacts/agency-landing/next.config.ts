@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   trailingSlash: false,
+  allowedDevOrigins: ["*.replit.dev", "*.pike.replit.dev"],
 };
 
 export default nextConfig;
