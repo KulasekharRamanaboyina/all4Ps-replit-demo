@@ -136,7 +136,7 @@ export function CaseStudyContent({ slug }: { slug: string }) {
           <div className="flex flex-col items-center justify-center gap-8">
             <h2 className="font-display text-6xl md:text-9xl font-bold text-white uppercase tracking-tight">{nextProject.title}</h2>
             <div className="p-6 rounded-full bg-white/5 border border-white/10 group-hover:bg-primary group-hover:border-primary transition-all duration-300">
-              <ArrowRight className="w-8 h-8 text-white group-hover:translate-x-2 transition-transform duration-300" />
+              <ArrowRight className="w-8 h-8 text-white group-hover:text-primary-foreground group-hover:translate-x-2 transition-transform duration-300" />
             </div>
           </div>
         </Link>

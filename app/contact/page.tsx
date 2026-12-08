@@ -180,7 +180,7 @@ export default function ContactPage() {
                       <FormMessage />
                     </FormItem>
                   )} />
-                  <button type="submit" className="w-full md:w-auto px-8 py-4 bg-white text-black font-bold uppercase tracking-widest hover:bg-primary hover:text-white transition-colors duration-300">
+                  <button type="submit" className="w-full md:w-auto px-8 py-4 bg-white text-black font-bold uppercase tracking-widest hover:bg-primary hover:text-primary-foreground transition-colors duration-300">
                     Send Message
                   </button>
                 </form>

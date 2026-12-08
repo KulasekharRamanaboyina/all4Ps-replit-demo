@@ -112,7 +112,7 @@ export default function BlogPage() {
                       <span className="text-white/80 block">{post.author}</span>
                       <span className="text-muted-foreground text-xs">{post.date}</span>
                     </div>
-                    <div className="w-8 h-8 rounded-full border border-white/10 flex items-center justify-center group-hover:bg-primary group-hover:border-primary group-hover:text-white transition-all duration-300">
+                    <div className="w-8 h-8 rounded-full border border-white/10 flex items-center justify-center group-hover:bg-primary group-hover:border-primary group-hover:text-primary-foreground transition-all duration-300">
                       <ArrowUpRight className="w-4 h-4" />
                     </div>
                   </div>
@@ -137,7 +137,7 @@ export default function BlogPage() {
             ) : (
               <form onSubmit={handleSubscribe} className="flex flex-col sm:flex-row gap-4">
                 <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Enter your email" required className="flex-1 bg-transparent border border-white/20 px-6 py-4 text-white focus:outline-none focus:border-primary transition-colors" />
-                <button type="submit" className="bg-white text-black font-semibold px-8 py-4 hover:bg-primary hover:text-white transition-colors uppercase tracking-widest text-sm">
+                <button type="submit" className="bg-white text-black font-semibold px-8 py-4 hover:bg-primary hover:text-primary-foreground transition-colors uppercase tracking-widest text-sm">
                   Subscribe
                 </button>
               </form>

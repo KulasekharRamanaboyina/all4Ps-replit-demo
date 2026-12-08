@@ -64,7 +64,7 @@ export function Services() {
                   href="/services"
                   className="shrink-0 p-3 rounded-full bg-white/5 border border-white/10 group-hover:bg-primary group-hover:border-primary transition-all duration-300"
                 >
-                  <ArrowRight className="w-5 h-5 text-white group-hover:translate-x-1 transition-transform duration-300" />
+                  <ArrowRight className="w-5 h-5 text-white group-hover:text-primary-foreground group-hover:translate-x-1 transition-transform duration-300" />
                 </Link>
               </div>
             </motion.div>

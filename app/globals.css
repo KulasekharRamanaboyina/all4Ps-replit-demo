@@ -73,8 +73,8 @@
   --popover-foreground: 0 0% 96%;
   --popover-border: 0 0% 12%;
 
-  --primary: 300 100% 25%;
-  --primary-foreground: 0 0% 100%;
+  --primary: 48 100% 50%;
+  --primary-foreground: 0 0% 4%;
 
   --secondary: 0 0% 12%;
   --secondary-foreground: 0 0% 96%;
@@ -82,14 +82,14 @@
   --muted: 0 0% 15%;
   --muted-foreground: 0 0% 60%;
 
-  --accent: 300 100% 25%;
-  --accent-foreground: 0 0% 100%;
+  --accent: 48 100% 50%;
+  --accent-foreground: 0 0% 4%;
 
   --destructive: 0 84.2% 60.2%;
   --destructive-foreground: 0 0% 98%;
 
   --input: 0 0% 12%;
-  --ring: 300 100% 25%;
+  --ring: 48 100% 50%;
 
   --app-font-sans: 'Manrope', sans-serif;
   --app-font-serif: Georgia, serif;

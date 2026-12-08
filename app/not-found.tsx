@@ -12,7 +12,7 @@ export default function NotFound() {
       </p>
       <Link
         href="/"
-        className="px-8 py-4 bg-white text-black font-semibold uppercase tracking-widest hover:bg-primary hover:text-white transition-colors duration-300"
+        className="px-8 py-4 bg-white text-black font-semibold uppercase tracking-widest hover:bg-primary hover:text-primary-foreground transition-colors duration-300"
       >
         Return Home
       </Link>

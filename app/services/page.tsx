@@ -111,7 +111,7 @@ export default function ServicesPage() {
                               </li>
                             ))}
                           </ul>
-                          <Link href="/contact" className="inline-block px-6 py-3 bg-white text-black font-semibold text-sm hover:bg-primary hover:text-white transition-colors duration-300">
+                          <Link href="/contact" className="inline-block px-6 py-3 bg-white text-black font-semibold text-sm hover:bg-primary hover:text-primary-foreground transition-colors duration-300">
                             Start a Project
                           </Link>
                         </div>
@@ -180,7 +180,7 @@ export default function ServicesPage() {
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
           >
-            <Link href="/contact" className="inline-block px-8 py-4 bg-primary text-white font-semibold text-lg hover:bg-white hover:text-black transition-colors duration-300">
+            <Link href="/contact" className="inline-block px-8 py-4 bg-primary text-primary-foreground font-semibold text-lg hover:bg-white hover:text-black transition-colors duration-300">
               Discuss Your Project
             </Link>
           </motion.div>

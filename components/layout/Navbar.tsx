@@ -63,7 +63,7 @@ export function Navbar() {
         <div className="hidden md:block">
           <Link
             href="/contact"
-            className="px-5 py-2.5 bg-white text-black font-semibold text-sm hover:bg-primary hover:text-white transition-colors duration-300 inline-block"
+            className="px-5 py-2.5 bg-white text-black font-semibold text-sm hover:bg-primary hover:text-primary-foreground transition-colors duration-300 inline-block"
           >
             Let&apos;s Talk
           </Link>
@@ -108,7 +108,7 @@ export function Navbar() {
               <Link
                 href="/contact"
                 onClick={() => setMobileMenuOpen(false)}
-                className="block text-center w-full px-5 py-4 bg-white text-black font-semibold text-lg hover:bg-primary hover:text-white transition-colors duration-300 uppercase tracking-widest"
+                className="block text-center w-full px-5 py-4 bg-white text-black font-semibold text-lg hover:bg-primary hover:text-primary-foreground transition-colors duration-300 uppercase tracking-widest"
               >
                 Let&apos;s Talk
               </Link>
@@ -126,7 +126,7 @@ export function Navbar() {
             exit={{ opacity: 0, y: 16 }}
             transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
             onClick={scrollToTop}
-            className="fixed bottom-8 right-8 z-50 w-12 h-12 bg-primary text-white flex items-center justify-center hover:bg-primary/80 transition-colors duration-200 shadow-lg shadow-primary/30"
+            className="fixed bottom-8 right-8 z-50 w-12 h-12 bg-primary text-primary-foreground flex items-center justify-center hover:bg-primary/80 transition-colors duration-200 shadow-lg shadow-primary/30"
             aria-label="Scroll to top"
           >
             <ArrowUp className="w-5 h-5" />
