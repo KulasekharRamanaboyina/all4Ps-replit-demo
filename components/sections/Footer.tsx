@@ -15,7 +15,7 @@ export function Footer() {
         >
           <div className="max-w-2xl">
             <h2 className="font-display text-5xl md:text-7xl lg:text-8xl font-bold text-white uppercase tracking-tight leading-[0.9] mb-8">
-              Let's Build <br />
+              Let&apos;s Build <br />
               <span className="text-primary">Something</span>
             </h2>
             <a

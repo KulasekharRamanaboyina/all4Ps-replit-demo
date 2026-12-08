@@ -47,3 +47,6 @@ Thumbs.db
 # Replit
 .cache/
 .local/
+
+# Generated Tailwind class list (scripts/tailwind-safelist.mjs)
+app/tailwind-safelist.generated.css

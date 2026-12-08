@@ -47,7 +47,7 @@ export function Hero() {
 
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-12 mt-12 md:mt-24">
           <motion.p variants={itemVariants} className="text-lg md:text-xl text-muted-foreground max-w-md font-light leading-relaxed">
-            Meridian is a design and engineering studio building cinematic experiences for the world's most ambitious companies.
+            Meridian is a design and engineering studio building cinematic experiences for the world&apos;s most ambitious companies.
           </motion.p>
 
           <motion.div variants={itemVariants}>

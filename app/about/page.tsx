@@ -61,7 +61,7 @@ export default function AboutPage() {
             viewport={{ once: true }}
             className="font-display text-3xl md:text-5xl lg:text-6xl font-bold text-white uppercase tracking-tight leading-tight"
           >
-            "We reject the ordinary. We build digital spaces that demand attention, provoke emotion, and drive undeniable value."
+            &quot;We reject the ordinary. We build digital spaces that demand attention, provoke emotion, and drive undeniable value.&quot;
           </motion.h2>
         </div>
       </section>
@@ -118,7 +118,7 @@ export default function AboutPage() {
                 </div>
                 <h4 className="font-display text-2xl font-bold text-white">{member.name}</h4>
                 <p className="text-primary mb-4">{member.role}</p>
-                <p className="text-sm text-muted-foreground italic">"{member.quote}"</p>
+                <p className="text-sm text-muted-foreground italic">&quot;{member.quote}&quot;</p>
               </motion.div>
             ))}
           </div>

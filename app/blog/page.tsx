@@ -132,7 +132,7 @@ export default function BlogPage() {
           <div>
             {subscribed ? (
               <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="bg-primary/20 border border-primary text-primary px-6 py-4 rounded">
-                Thank you for subscribing. We'll be in touch soon.
+                Thank you for subscribing. We&apos;ll be in touch soon.
               </motion.div>
             ) : (
               <form onSubmit={handleSubscribe} className="flex flex-col sm:flex-row gap-4">

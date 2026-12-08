@@ -172,7 +172,7 @@ export default function ServicesPage() {
             viewport={{ once: true }}
             className="font-display text-3xl md:text-5xl font-bold text-white leading-tight mb-12"
           >
-            We don't publish rates. Every engagement is scoped to what you actually need, not a generic package.
+            We don&apos;t publish rates. Every engagement is scoped to what you actually need, not a generic package.
           </motion.h2>
           <motion.div
             initial={{ opacity: 0 }}

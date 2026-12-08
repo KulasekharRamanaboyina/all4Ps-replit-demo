@@ -65,7 +65,7 @@ export default function ContactPage() {
           className="mb-16 md:mb-24"
         >
           <h1 className="font-display text-5xl md:text-8xl lg:text-[8rem] font-bold text-white uppercase tracking-tight leading-[0.9] mb-8">
-            Let's Build <br />
+            Let&apos;s Build <br />
             <span className="text-primary">Something</span>
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl font-light">
@@ -112,7 +112,7 @@ export default function ContactPage() {
                 </div>
                 <h3 className="font-display text-3xl font-bold text-white mb-4">Inquiry Received</h3>
                 <p className="text-muted-foreground text-lg max-w-md mx-auto">
-                  Thank you for reaching out. We'll review your details and get back to you within 24 hours.
+                  Thank you for reaching out. We&apos;ll review your details and get back to you within 24 hours.
                 </p>
                 <button onClick={() => setIsSubmitted(false)} className="mt-8 text-primary hover:text-white transition-colors">
                   Send another message

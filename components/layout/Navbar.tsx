@@ -65,7 +65,7 @@ export function Navbar() {
             href="/contact"
             className="px-5 py-2.5 bg-white text-black font-semibold text-sm hover:bg-primary hover:text-white transition-colors duration-300 inline-block"
           >
-            Let's Talk
+            Let&apos;s Talk
           </Link>
         </div>
 
@@ -110,7 +110,7 @@ export function Navbar() {
                 onClick={() => setMobileMenuOpen(false)}
                 className="block text-center w-full px-5 py-4 bg-white text-black font-semibold text-lg hover:bg-primary hover:text-white transition-colors duration-300 uppercase tracking-widest"
               >
-                Let's Talk
+                Let&apos;s Talk
               </Link>
             </motion.div>
           </motion.div>

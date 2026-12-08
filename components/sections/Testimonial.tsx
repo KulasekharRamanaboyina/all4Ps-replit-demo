@@ -15,9 +15,9 @@ export function Testimonial() {
           viewport={{ once: true }}
           transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
         >
-          <div className="text-primary text-6xl md:text-8xl font-serif mb-6 leading-none">"</div>
+          <div className="text-primary text-6xl md:text-8xl font-serif mb-6 leading-none">&quot;</div>
           <h3 className="font-display text-2xl md:text-4xl lg:text-5xl font-medium text-white leading-tight mb-12">
-            Meridian didn't just build our digital presence. They redefined how our market perceives us. The craftsmanship is simply uncompromising.
+            Meridian didn&apos;t just build our digital presence. They redefined how our market perceives us. The craftsmanship is simply uncompromising.
           </h3>
           
           <div className="flex flex-col items-center justify-center">

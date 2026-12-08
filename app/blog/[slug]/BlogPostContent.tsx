@@ -85,7 +85,7 @@ export function BlogPostContent({ slug }: { slug: string }) {
                   transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
                   className="text-3xl md:text-4xl font-display font-bold text-white border-l-4 border-primary pl-8 my-16 leading-tight"
                 >
-                  "{pullQuote}"
+                  &quot;{pullQuote}&quot;
                 </motion.blockquote>
               )}
             </div>
